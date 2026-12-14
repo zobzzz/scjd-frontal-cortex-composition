@@ -1,0 +1,13 @@
+* text=auto
+*.R text eol=lf
+*.md text eol=lf
+*.cff text eol=lf
+*.lock text eol=lf
+*.csv text eol=lf
+*.tiff binary
+*.tif binary
+*.png binary
+*.pdf binary
+*.xlsx binary
+*.gz binary
+*.tar binary

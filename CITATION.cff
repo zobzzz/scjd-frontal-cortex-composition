@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below and cite the associated article."
+title: "Cell-type composition and the frontal cortex transcriptome of sporadic Creutzfeldt-Jakob disease: analysis code"
+type: software
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/zobzzz/scjd-frontal-cortex-composition"
+authors:
+  - family-names: "Carvalho"
+    given-names: "Enzo França Almeida"
+    affiliation: "Faculdade Zarns, Salvador, Bahia, Brazil"
+    orcid: "https://orcid.org/0009-0004-1457-3384"
+  - family-names: "Cunha"
+    name-particle: "da"
+    given-names: "Mariana Seara"
+    affiliation: "Faculdade Zarns, Salvador, Bahia, Brazil"
+  - family-names: "Carvalho"
+    name-particle: "de"
+    given-names: "Fernando França Almeida"
+    affiliation: "Faculdade Zarns, Salvador, Bahia, Brazil"
+  - family-names: "Carvalho"
+    name-particle: "de"
+    given-names: "Pietro França Almeida"
+    affiliation: "Faculdade Zarns, Salvador, Bahia, Brazil"
+  - family-names: "Santos"
+    name-particle: "Dos"
+    given-names: "Márcio Igor Santana"
+    affiliation: "Faculdade Zarns, Salvador, Bahia, Brazil"
+  - family-names: "Almeida"
+    given-names: "Marcos Cezar França"
+    affiliation: "Hospital Santa Izabel, Salvador, Bahia, Brazil"
+  - family-names: "Andrade"
+    given-names: "Antônio de Souza"
+    name-suffix: "Filho"
+    affiliation: "Federal University of Bahia, Salvador, Bahia, Brazil"
+keywords:
+  - "Creutzfeldt-Jakob disease"
+  - "prion disease"
+  - "transcriptomics"
+  - "meta-analysis"
+  - "cell-type deconvolution"
+  - "R"
+abstract: >-
+  A single R script that reproduces every number, supplementary table and figure of a study of the frontal cortex
+  transcriptome of sporadic Creutzfeldt-Jakob disease. It combines two public discovery cohorts by weighted Stouffer
+  meta-analysis, tests the robustness and replication of the resulting signature, estimates cell-type composition
+  with marker scores and deconvolution, repeats the analysis after adjustment for composition with sensitivity
+  analyses, and compares the signature with Alzheimer's and Huntington's disease.

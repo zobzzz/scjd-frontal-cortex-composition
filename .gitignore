@@ -1,0 +1,13 @@
+data/*
+!data/README.md
+results/*
+!results/README.md
+figures/*
+!figures/README.md
+submission/
+renv/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
